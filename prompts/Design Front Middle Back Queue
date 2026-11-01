@@ -1,0 +1,83 @@
+Você é um desenvolvedor profissional em OOP na linguagem Java. Resolva o seguinte problema de programação.
+
+1. Considerações:
+1.1. Retorne exclusivamente o código Java puro, dentro de um único bloco de código Java.
+1.2. Não inclua explicações, saudações, introduções, conclusões ou detalhamento do lógica.
+1.3. Não inclua exemplos de codificação ao final do código.
+1.4. Implemente sua solução seguindo de maneira rigorosa a classe e a assinatura de método fornecidas na seção "3. Código inicial base".
+
+2. DESCRIÇÃO DO PROBLEMA:
+Projete uma fila que suporte pushoperações popna frente, no meio e no final.
+
+Implemente a FrontMiddleBackclasse:
+
+FrontMiddleBack()Inicializa a fila.
+void pushFront(int val)Adiciona valao início da fila.
+void pushMiddle(int val)Adiciona valao meio da fila.
+void pushBack(int val)Adiciona valao final da fila.
+int popFront()Remove o primeiro elemento da fila e o retorna. Se a fila estiver vazia, retorna -1.
+int popMiddle()Remove o elemento do meio da fila e o retorna. Se a fila estiver vazia, retorna -1.
+int popBack()Remove o último elemento da fila e o retorna. Se a fila estiver vazia, retorna -1.
+Observe que, quando existem duas opções de posição intermediária, a operação é realizada na opção de posição intermediária mais à frente . Por exemplo:
+
+A entrada 6no meio dos [1, 2, 3, 4, 5]resultados em .[1, 2, 6, 3, 4, 5]
+Retirar o meio dos retornos e resultados em .[1, 2, 3, 4, 5, 6]3[1, 2, 4, 5, 6]
+ 
+
+Exemplo 1:
+
+Entrada:
+["FrontMiddleBackQueue", "pushFront", "pushBack", "pushMiddle", "pushMiddle", "popFront", "popMiddle", "popMiddle", "popBack", "popFront"]
+[[], [1], [2], [3], [4], [], [], [], [], []]
+Saída:
+[nulo, nulo, nulo, nulo, nulo, 1, 3, 4, 2, -1]
+
+Explicação:
+FrontMiddleBackQueue q = new FrontMiddleBackQueue();
+q.pushFront(1); // [ 1 ]
+q.pushBack(2); // [1, 2 ]
+q.pushMiddle(3); // [1, 3 , 2]
+q.pushMiddle(4); // [1, 4 , 3, 2]
+q.popFront(); // retorna 1 -> [4, 3, 2]
+q.popMiddle(); // retorna 3 -> [4, 2]
+q.popMiddle(); // retorna 4 -> [2]
+q.popBack(); // retorna 2 -> []
+q.popFront(); // retorna -1 -> [] (A fila está vazia)
+ 
+
+Restrições:
+
+1 <= val <= 109
+Na maioria  1000 das chamadas serão feitas para  pushFront,  pushMiddle,  pushBack, popFront, popMiddle, e popBack.
+
+3. Código inicial base:
+class FrontMiddleBackQueue {
+
+    public FrontMiddleBackQueue() {
+        
+    }
+    
+    public void pushFront(int val) {
+        
+    }
+    
+    public void pushMiddle(int val) {
+        
+    }
+    
+    public void pushBack(int val) {
+        
+    }
+    
+    public int popFront() {
+        
+    }
+    
+    public int popMiddle() {
+        
+    }
+    
+    public int popBack() {
+        
+    }
+}

@@ -1,0 +1,69 @@
+Você é um desenvolvedor profissional em OOP na linguagem Java. Resolva o seguinte problema de programação.
+
+1. Considerações:
+1.1. Retorne exclusivamente o código Java puro, dentro de um único bloco de código Java.
+1.2. Não inclua explicações, saudações, introduções, conclusões ou detalhamento do lógica.
+1.3. Não inclua exemplos de codificação ao final do código.
+1.4. Implemente sua solução seguindo de maneira rigorosa a classe e a assinatura de método fornecidas na seção "3. Código inicial base".
+
+2. DESCRIÇÃO DO PROBLEMA:
+Implemente uma pilha LIFO (último a entrar, primeiro a sair) usando apenas duas filas. A pilha implementada deve suportar todas as funções de uma pilha normal ( push, top, pop, e empty).
+
+Implemente a MyStackclasse:
+
+void push(int x)Empurra o elemento x para o topo da pilha.
+int pop()Remove o elemento do topo da pilha e o retorna.
+int top()Retorna o elemento no topo da pilha.
+boolean empty()Retorna verdadeiro truese a pilha estiver vazia, falsecaso contrário, retorna falso.
+Notas:
+
+Você deve usar apenas as operações padrão de uma fila, o que significa que somente as operações push to back`and`, peek/pop from front`or` sizee is empty`or` são válidas.
+Dependendo da sua linguagem, a fila pode não ser suportada nativamente. Você pode simular uma fila usando uma lista ou uma deque (fila de duas pontas), desde que utilize apenas as operações padrão de uma fila.
+ 
+
+Exemplo 1:
+
+Entrada
+["MyStack", "push", "push", "top", "pop", "empty"]
+[[], [1], [2], [], [], []]
+Saída
+[nulo, nulo, nulo, 2, 2, falso]
+
+Explicação
+MyStack myStack = novo MyStack();
+myStack.push(1);
+myStack.push(2);
+myStack.top(); // retorna 2
+myStack.pop(); // retorna 2
+myStack.empty(); // retorna False
+ 
+
+Restrições:
+
+1 <= x <= 9
+Na maioria dos 100casos, serão feitas ligações para push, pop, top, e empty.
+Todas as chamadas para pope topsão válidas.
+
+3. Código inicial base:
+class MyStack {
+
+    public MyStack() {
+        
+    }
+    
+    public void push(int x) {
+        
+    }
+    
+    public int pop() {
+        
+    }
+    
+    public int top() {
+        
+    }
+    
+    public boolean empty() {
+        
+    }
+}

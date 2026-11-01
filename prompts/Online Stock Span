@@ -1,0 +1,56 @@
+Você é um desenvolvedor profissional em OOP na linguagem Java. Resolva o seguinte problema de programação.
+
+1. Considerações:
+1.1. Retorne exclusivamente o código Java puro, dentro de um único bloco de código Java.
+1.2. Não inclua explicações, saudações, introduções, conclusões ou detalhamento do lógica.
+1.3. Não inclua exemplos de codificação ao final do código.
+1.4. Implemente sua solução seguindo de maneira rigorosa a classe e a assinatura de método fornecidas na seção "3. Código inicial base".
+
+2. DESCRIÇÃO DO PROBLEMA:
+Elabore um algoritmo que colete cotações diárias de preços de uma ação e retorne a amplitude da variação do preço dessa ação no dia atual.
+
+A amplitude da variação do preço de uma ação em um dia é o número máximo de dias consecutivos (a partir desse dia e retrocedendo) em que o preço da ação foi menor ou igual ao preço desse dia.
+
+Por exemplo, se o preço da ação nos últimos quatro dias for de [7,2,1,2]e o preço da ação hoje for de 2, então o período de hoje é 4, porque a partir de hoje, o preço da ação foi menor ou igual a 2 por 4 dias consecutivos.
+Além disso, se o preço da ação nos últimos quatro dias for [7,34,1,2]e o preço da ação hoje for 8, então o intervalo de hoje é 3porque, a partir de hoje, o preço da ação foi menor ou igual 8a por 3dias consecutivos.
+Implemente a StockSpannerclasse:
+
+StockSpanner()Inicializa o objeto da classe.
+int next(int price)Retorna a amplitude da variação do preço da ação, dado que o preço atual é price.
+ 
+
+Exemplo 1:
+
+Entrada
+["StockSpanner", "próximo", "próximo", "próximo", "próximo", "próximo", "próximo"]
+[[], [100], [80], [60], [70], [60], [75], [85]]
+Saída
+[nulo, 1, 1, 1, 2, 1, 4, 6]
+
+Explicação
+StockSpanner stockSpanner = novo StockSpanner();
+stockSpanner.next(100); // retorna 1
+stockSpanner.next(80); // retorna 1
+stockSpanner.next(60); // retorna 1
+stockSpanner.next(70); // retorna 2
+stockSpanner.next(60); // retorna 1
+stockSpanner.next(75); // retorna 4, porque os últimos 4 preços (incluindo o preço de hoje de 75) foram menores ou iguais ao preço de hoje.
+stockSpanner.next(85); // retorna 6
+ 
+
+Restrições:
+
+1 <= price <= 105
+Na maioria das vezes, as chamadas serão feitas para .104next
+
+3. Código inicial base:
+class StockSpanner {
+
+    public StockSpanner() {
+        
+    }
+    
+    public int next(int price) {
+        
+    }
+}

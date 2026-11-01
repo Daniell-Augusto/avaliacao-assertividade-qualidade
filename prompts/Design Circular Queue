@@ -1,0 +1,84 @@
+Você é um desenvolvedor profissional em OOP na linguagem Java. Resolva o seguinte problema de programação.
+
+1. Considerações:
+1.1. Retorne exclusivamente o código Java puro, dentro de um único bloco de código Java.
+1.2. Não inclua explicações, saudações, introduções, conclusões ou detalhamento do lógica.
+1.3. Não inclua exemplos de codificação ao final do código.
+1.4. Implemente sua solução seguindo de maneira rigorosa a classe e a assinatura de método fornecidas na seção "3. Código inicial base".
+
+2. DESCRIÇÃO DO PROBLEMA:
+Projete sua implementação da fila circular. A fila circular é uma estrutura de dados linear na qual as operações são realizadas com base no princípio FIFO (First In First Out - Primeiro a Entrar, Primeiro a Sair), e a última posição é conectada de volta à primeira posição para formar um círculo. Também é chamada de "buffer circular".
+
+Uma das vantagens da fila circular é que podemos aproveitar os espaços à frente da fila. Numa fila normal, quando a fila fica cheia, não podemos inserir o próximo elemento, mesmo que haja espaço à frente. Mas, usando a fila circular, podemos usar esse espaço para armazenar novos valores.
+
+Implemente a MyCircularQueueclasse:
+
+MyCircularQueue(k)Inicializa o objeto com o tamanho da fila definido como k.
+int Front()Obtém o primeiro item da fila. Se a fila estiver vazia, retorna -1.
+int Rear()Obtém o último item da fila. Se a fila estiver vazia, retorna -1.
+boolean enQueue(int value)Insere um elemento na fila circular. Retorna truese a operação for bem-sucedida.
+boolean deQueue()Remove um elemento da fila circular. Retorna verdadeiro truese a operação for bem-sucedida.
+boolean isEmpty()Verifica se a fila circular está vazia ou não.
+boolean isFull()Verifica se a fila circular está cheia ou não.
+Você deve resolver o problema sem usar a estrutura de dados de fila integrada em sua linguagem de programação. 
+
+ 
+
+Exemplo 1:
+
+Entrada
+["MinhaFilaCircular", "enfileirar", "enfileirar", "enfileirar", "enfileirar", "traseiro", "estáCheia", "desenfileirar", "enfileirar", "traseiro"]
+[[3], [1], [2], [3], [4], [], [], [], [4], []]
+Saída
+[nulo, verdadeiro, verdadeiro, verdadeiro, falso, 3, verdadeiro, verdadeiro, verdadeiro, 4]
+
+Explicação
+MinhaFilaCircular minhaFilaCircular = novo MinhaFilaCircular(3);
+myCircularQueue.enQueue(1); // retorna True
+myCircularQueue.enQueue(2); // retorna True
+myCircularQueue.enQueue(3); // retorna True
+myCircularQueue.enQueue(4); // retorna False
+minhaFilaCircular.Traseira(); // retorna 3
+minhaFilaCircular.isFull(); // retorna True
+myCircularQueue.deQueue(); // retorna True
+minhaFilaCircular.enFila(4); // retorna Verdadeiro
+minhaFilaCircular.Traseira(); // retorna 4
+ 
+
+Restrições:
+
+1 <= k <= 1000
+0 <= value <= 1000
+Na maioria 3000das chamadas serão feitas para  enQueue, deQueue,  Front,  Rear,  isEmpty, e  isFull.
+
+3. Código inicial base:
+class MyCircularQueue {
+
+    public MyCircularQueue(int k) {
+        
+    }
+    
+    public boolean enQueue(int value) {
+        
+    }
+    
+    public boolean deQueue() {
+        
+    }
+    
+    public int Front() {
+        
+    }
+    
+    public int Rear() {
+        
+    }
+    
+    public boolean isEmpty() {
+        
+    }
+    
+    public boolean isFull() {
+        
+    }
+}

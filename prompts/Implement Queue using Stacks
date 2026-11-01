@@ -1,0 +1,69 @@
+Você é um desenvolvedor profissional em OOP na linguagem Java. Resolva o seguinte problema de programação.
+
+1. Considerações:
+1.1. Retorne exclusivamente o código Java puro, dentro de um único bloco de código Java.
+1.2. Não inclua explicações, saudações, introduções, conclusões ou detalhamento do lógica.
+1.3. Não inclua exemplos de codificação ao final do código.
+1.4. Implemente sua solução seguindo de maneira rigorosa a classe e a assinatura de método fornecidas na seção "3. Código inicial base".
+
+2. DESCRIÇÃO DO PROBLEMA:
+Implemente uma fila FIFO (primeiro a entrar, primeiro a sair) usando apenas duas pilhas. A fila implementada deve suportar todas as funções de uma fila normal ( push, peek, pop, e empty).
+
+Implemente a MyQueueclasse:
+
+void push(int x)Empurra o elemento x para o final da fila.
+int pop()Remove o elemento do início da fila e o retorna.
+int peek()Retorna o elemento que está no início da fila.
+boolean empty()Retorna verdadeiro truese a fila estiver vazia, falsecaso contrário, retorna falso.
+Notas:
+
+Você deve usar apenas as operações padrão de uma pilha, o que significa que somente as operações push to top`and`, peek/pop from top`or`, size`and` e ` is emptyor` são válidas.
+Dependendo da sua linguagem, a pilha pode não ser suportada nativamente. Você pode simular uma pilha usando uma lista ou uma deque (fila de duas pontas), desde que utilize apenas as operações padrão de uma pilha.
+ 
+
+Exemplo 1:
+
+Entrada
+["MinhaFila", "empurrar", "empurrar", "espiar", "estourar", "vazio"]
+[[], [1], [2], [], [], []]
+Saída
+[nulo, nulo, nulo, 1, 1, falso]
+
+Explicação
+MinhaFila minhaFila = novo MinhaFila();
+myQueue.push(1); // fila é: [1]
+myQueue.push(2); // a fila é: [1, 2] (o elemento mais à esquerda é o início da fila)
+myQueue.peek(); // retorna 1
+myQueue.pop(); // retorna 1, a fila é [2]
+minhaFila.vazia(); // retorna falso
+ 
+
+Restrições:
+
+1 <= x <= 9
+Na maioria dos 100 casos, serão feitas ligações para push, pop, peek, e empty.
+Todas as chamadas para pope peeksão válidas.
+
+3. Código inicial base:
+class MyQueue {
+
+    public MyQueue() {
+        
+    }
+    
+    public void push(int x) {
+        
+    }
+    
+    public int pop() {
+        
+    }
+    
+    public int peek() {
+        
+    }
+    
+    public boolean empty() {
+        
+    }
+}

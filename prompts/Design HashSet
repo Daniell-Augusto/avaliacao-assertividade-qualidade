@@ -1,0 +1,62 @@
+Você é um desenvolvedor profissional em OOP na linguagem Java. Resolva o seguinte problema de programação.
+
+1. Considerações:
+1.1. Retorne exclusivamente o código Java puro, dentro de um único bloco de código Java.
+1.2. Não inclua explicações, saudações, introduções, conclusões ou detalhamento do lógica.
+1.3. Não inclua exemplos de codificação ao final do código.
+1.4. Implemente sua solução seguindo de maneira rigorosa a classe e a assinatura de método fornecidas na seção "3. Código inicial base".
+
+2. DESCRIÇÃO DO PROBLEMA:
+Projete um HashSet sem usar nenhuma biblioteca de tabela hash integrada.
+
+Implementar MyHashSetclasse:
+
+void add(key)Insere o valor keyno HashSet.
+bool contains(key)Retorna se o valor keyexiste ou não no HashSet.
+void remove(key)Remove o valor keydo HashSet. Se o valor keynão existir no HashSet, nada acontece.
+ 
+
+Exemplo 1:
+
+Entrada
+["MyHashSet", "adicionar", "adicionar", "contém", "contém", "adicionar", "contém", "remover", "contém"]
+[[], [1], [2], [1], [3], [2], [2], [2], [2]]
+Saída
+[nulo, nulo, nulo, verdadeiro, falso, nulo, verdadeiro, nulo, falso]
+
+Explicação
+MyHashSet myHashSet = novo MyHashSet();
+myHashSet.add(1); // conjunto = [1]
+myHashSet.add(2); // conjunto = [1, 2]
+myHashSet.contains(1); // retorna True
+myHashSet.contains(3); // retorna False, (não encontrado)
+myHashSet.add(2); // conjunto = [1, 2]
+myHashSet.contains(2); // retorna True
+myHashSet.remove(2); // conjunto = [1]
+myHashSet.contains(2); // retorna False, (já removido)
+ 
+
+Restrições:
+
+0 <= key <= 106
+Na maioria dos casos , serão feitas chamadas para , , e .104addremovecontains
+
+3. Código inicial base:
+class MyHashSet {
+
+    public MyHashSet() {
+        
+    }
+    
+    public void add(int key) {
+        
+    }
+    
+    public void remove(int key) {
+        
+    }
+    
+    public boolean contains(int key) {
+        
+    }
+}

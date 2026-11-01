@@ -1,0 +1,99 @@
+Você é um desenvolvedor profissional em OOP na linguagem Java. Resolva o seguinte problema de programação.
+
+1. Considerações:
+1.1. Retorne exclusivamente o código Java puro, dentro de um único bloco de código Java.
+1.2. Não inclua explicações, saudações, introduções, conclusões ou detalhamento do lógica.
+1.3. Não inclua exemplos de codificação ao final do código.
+1.4. Implemente sua solução seguindo de maneira rigorosa a classe e a assinatura de método fornecidas na seção "3. Código inicial base".
+
+2. DESCRIÇÃO DO PROBLEMA:
+Um sistema de metrô está monitorando o tempo de deslocamento dos passageiros entre diferentes estações. Esses dados são usados ​​para calcular o tempo médio de viagem entre uma estação e outra.
+
+Implemente a UndergroundSystemclasse:
+
+void checkIn(int id, string stationName, int t)
+Um cliente com um ID de cartão igual a id, faz o check-in na estação stationNameno horário t.
+Um cliente só pode fazer o check-in em um local por vez.
+void checkOut(int id, string stationName, int t)
+Um cliente com um ID de cartão igual a id, faz o check-out na estação stationNameno horário t.
+double getAverageTime(string startStation, string endStation)
+Retorna o tempo médio de viagem de startStationpara endStation.
+O tempo médio é calculado a partir de todos os tempos de viagem anteriores de startStationpara endStationque ocorreram diretamente , ou seja, um check-in em startStationseguido de um check-out em endStation.
+O tempo de viagem de um ponto startStationa outro endStation pode ser diferente do tempo de viagem de um ponto endStationa outro startStation.
+Haverá pelo menos um cliente que já viajou de um local startStationpara endStationoutro antes getAverageTimede ser contatado.
+Você pode assumir que todas as chamadas aos métodos ` checkInand` checkOutsão consistentes. Se um cliente fizer check-in no horário ` t` e check-out no horário `t` , então `and` será igual a `t` . Todos os eventos ocorrem em ordem cronológica.t1t2t1 < t2
+
+ 
+
+Exemplo 1:
+
+Entrada
+["SistemaSubterrâneo","checkIn","checkIn","checkIn","checkOut","checkOut","checkOut","getAverageTime","getAverageTime","checkIn","getAverageTime","checkOut","getAverageTime"]
+[[],[45,"Leyton",3],[32,"Paradise",8],[27,"Leyton",10],[45,"Waterloo",15],[27,"Waterloo",20],[32,"Cambridge",22],["Paradise","Cambridge"],["Leyton","Waterloo"],[10,"Leyton",24],["Leyton","Waterloo"],[10,"Waterloo",38],["Leyton","Waterloo"]]
+
+Saída
+[null,null,null,null,null,null,null,14.00000,11.00000,null,11.00000,null,12.00000]
+
+Explicação
+SistemaSubterrâneo sistemaSubterrâneo = novo SistemaSubterrâneo();
+undergroundSystem.checkIn(45, "Leyton", 3);
+undergroundSystem.checkIn(32, "Paradise", 8);
+undergroundSystem.checkIn(27, "Leyton", 10);
+undergroundSystem.checkOut(45, "Waterloo", 15); // Cliente 45 "Leyton" -> "Waterloo" em 15-3 = 12
+undergroundSystem.checkOut(27, "Waterloo", 20); // Cliente 27 "Leyton" -> "Waterloo" em 20-10 = 10
+undergroundSystem.checkOut(32, "Cambridge", 22); // Cliente 32 "Paradise" -> "Cambridge" em 22-8 = 14
+undergroundSystem.getAverageTime("Paradise", "Cambridge"); // retorna 14.00000. Uma viagem "Paradise" -> "Cambridge", (14) / 1 = 14
+undergroundSystem.getAverageTime("Leyton", "Waterloo"); // retorna 11.00000. Duas viagens "Leyton" -> "Waterloo", (10 + 12) / 2 = 11
+undergroundSystem.checkIn(10, "Leyton", 24);
+undergroundSystem.getAverageTime("Leyton", "Waterloo"); // retorna 11.00000
+undergroundSystem.checkOut(10, "Waterloo", 38); // Cliente 10 "Leyton" -> "Waterloo" em 38-24 = 14
+undergroundSystem.getAverageTime("Leyton", "Waterloo"); // retorna 12.00000. Três viagens "Leyton" -> "Waterloo", (10 + 12 + 14) / 3 = 12
+Exemplo 2:
+
+Entrada
+["SistemaSubterrâneo","checkIn","checkOut","getAverageTime","checkIn","checkOut","getAverageTime","checkIn","checkOut","getAverageTime"]
+[[],[10,"Leyton",3],[10,"Paradise",8],["Leyton","Paradise"],[5,"Leyton",10],[5,"Paradise",16],["Leyton","Paradise"],[2,"Leyton",21],[2,"Paradise",30],["Leyton","Paradise"]]
+
+Saída
+[null,null,null,5.00000,null,null,5.50000,null,null,6.66667]
+
+Explicação
+SistemaSubterrâneo sistemaSubterrâneo = novo SistemaSubterrâneo();
+undergroundSystem.checkIn(10, "Leyton", 3);
+undergroundSystem.checkOut(10, "Paradise", 8); // Cliente 10 "Leyton" -> "Paradise" em 8-3 = 5
+undergroundSystem.getAverageTime("Leyton", "Paradise"); // retorna 5.00000, (5) / 1 = 5
+undergroundSystem.checkIn(5, "Leyton", 10);
+undergroundSystem.checkOut(5, "Paradise", 16); // Cliente 5 "Leyton" -> "Paradise" em 16-10 = 6
+undergroundSystem.getAverageTime("Leyton", "Paradise"); // retorna 5.50000, (5 + 6) / 2 = 5.5
+undergroundSystem.checkIn(2, "Leyton", 21);
+undergroundSystem.checkOut(2, "Paradise", 30); // Cliente 2 "Leyton" -> "Paradise" em 30-21 = 9
+undergroundSystem.getAverageTime("Leyton", "Paradise"); // retorna 6.66667, (5 + 6 + 9) / 3 = 6.66667
+ 
+
+Restrições:
+
+1 <= id, t <= 106
+1 <= stationName.length, startStation.length, endStation.length <= 10
+Todas as sequências de caracteres são compostas por letras maiúsculas e minúsculas do alfabeto inglês e dígitos.
+Haverá no máximo chamadas no total para , , e .2 * 104checkIncheckOutgetAverageTime
+Serão aceitas respostas com uma margem de erro de até um determinado valor.10-5
+
+3. Código inicial base:
+class UndergroundSystem {
+
+    public UndergroundSystem() {
+        
+    }
+    
+    public void checkIn(int id, String stationName, int t) {
+        
+    }
+    
+    public void checkOut(int id, String stationName, int t) {
+        
+    }
+    
+    public double getAverageTime(String startStation, String endStation) {
+        
+    }
+}

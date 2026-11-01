@@ -1,0 +1,60 @@
+Você é um desenvolvedor profissional em OOP na linguagem Java. Resolva o seguinte problema de programação.
+
+1. Considerações:
+1.1. Retorne exclusivamente o código Java puro, dentro de um único bloco de código Java.
+1.2. Não inclua explicações, saudações, introduções, conclusões ou detalhamento do lógica.
+1.3. Não inclua exemplos de codificação ao final do código.
+1.4. Implemente sua solução seguindo de maneira rigorosa a classe e a assinatura de método fornecidas na seção "3. Código inicial base".
+
+2. DESCRIÇÃO DO PROBLEMA:
+Projete uma estrutura de dados que suporte a adição de novas palavras e a verificação se uma string corresponde a alguma string adicionada anteriormente.
+
+Implemente a WordDictionaryclasse:
+
+WordDictionary() Inicializa o objeto.
+void addWord(word)Adiciona wordà estrutura de dados, podendo ser correspondida posteriormente.
+bool search(word) Retorna verdadeiro truese houver alguma string na estrutura de dados que corresponda word ou falsefalso caso contrário. wordPode conter pontos, '.'onde os pontos podem ser associados a qualquer letra.
+ 
+
+Exemplo:
+
+Entrada
+["Dicionário de palavras","adicionar palavra","adicionar palavra","adicionar palavra","buscar","buscar","buscar","buscar"]
+[[],["mau"],["pai"],["bravo"],["pad"],["mau"],[".ad"],["b.."]]
+Saída
+[null,null,null,null,false,true,true,true]
+
+Explicação
+DicionárioDePalavras dicionárioDePalavras = novo DicionárioDePalavras();
+wordDictionary.addWord("ruim");
+wordDictionary.addWord("pai");
+wordDictionary.addWord("louco");
+wordDictionary.search("pad"); // retorna False
+wordDictionary.search("bad"); // retorna True
+wordDictionary.search(".ad"); // retorna True
+wordDictionary.search("b.."); // retorna True
+ 
+
+Restrições:
+
+1 <= word.length <= 25
+word" in" addWordconsiste em letras minúsculas do alfabeto inglês.
+wordsearchconsiste em letras '.'inglesas minúsculas ou em letras do alfabeto inglês.
+Haverá, no máximo, 2pontos wordpara searchas consultas.
+Na maioria das vezes , serão feitas chamadas para e .104addWordsearch
+
+3. Código inicial base:
+class WordDictionary {
+
+    public WordDictionary() {
+        
+    }
+    
+    public void addWord(String word) {
+        
+    }
+    
+    public boolean search(String word) {
+        
+    }
+}

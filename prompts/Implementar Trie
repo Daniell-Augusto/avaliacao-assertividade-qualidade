@@ -1,0 +1,62 @@
+Você é um desenvolvedor profissional em OOP na linguagem Java. Resolva o seguinte problema de programação.
+
+1. Considerações:
+1.1. Retorne exclusivamente o código Java puro, dentro de um único bloco de código Java.
+1.2. Não inclua explicações, saudações, introduções, conclusões ou detalhamento do lógica.
+1.3. Não inclua exemplos de codificação ao final do código.
+1.4. Implemente sua solução seguindo de maneira rigorosa a classe e a assinatura de método fornecidas na seção "3. Código inicial base".
+
+2. DESCRIÇÃO DO PROBLEMA:
+Uma trie (pronuncia-se "tri") ou árvore de prefixos é uma estrutura de dados em forma de árvore usada para armazenar e recuperar chaves em um conjunto de dados de strings de forma eficiente. Existem várias aplicações para essa estrutura de dados, como autocompletar e corretor ortográfico.
+
+Implemente a classe Trie:
+
+Trie()Inicializa o objeto trie.
+void insert(String word)Insere a string wordna árvore trie.
+boolean search(String word)Retorna verdadeiro truese a string wordestiver na árvore trie (ou seja, se foi inserida anteriormente) e falsefalso caso contrário.
+boolean startsWith(String prefix)Retorna verdadeiro truese houver uma string inserida anteriormente wordque tenha o prefixo "" prefix, e falsefalso caso contrário.
+ 
+
+Exemplo 1:
+
+Entrada
+["Tente", "inserir", "pesquisar", "pesquisar", "começaCom", "inserir", "pesquisar"]
+[[], ["apple"], ["apple"], ["app"], ["app"], ["app"], ["app"]]
+Saída
+[nulo, nulo, verdadeiro, falso, verdadeiro, nulo, verdadeiro]
+
+Explicação
+Trie trie = new Trie();
+trie.insert("maçã");
+trie.search("apple"); // retorna True
+trie.search("app"); // retorna False
+trie.startsWith("app"); // retorna True
+trie.insert("app");
+trie.search("app"); // retorna True
+ 
+
+Restrições:
+
+1 <= word.length, prefix.length <= 2000
+worde prefixconsistem apenas em letras minúsculas do alfabeto inglês.
+No máximo , serão feitas chamadas para , , e .3 * 104insertsearchstartsWith
+
+3. Código inicial base:
+class Trie {
+
+    public Trie() {
+        
+    }
+    
+    public void insert(String word) {
+        
+    }
+    
+    public boolean search(String word) {
+        
+    }
+    
+    public boolean startsWith(String prefix) {
+        
+    }
+}

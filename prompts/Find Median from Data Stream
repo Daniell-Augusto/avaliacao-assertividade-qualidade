@@ -1,0 +1,64 @@
+Você é um desenvolvedor profissional em OOP na linguagem Java. Resolva o seguinte problema de programação.
+
+1. Considerações:
+1.1. Retorne exclusivamente o código Java puro, dentro de um único bloco de código Java.
+1.2. Não inclua explicações, saudações, introduções, conclusões ou detalhamento do lógica.
+1.3. Não inclua exemplos de codificação ao final do código.
+1.4. Implemente sua solução seguindo de maneira rigorosa a classe e a assinatura de método fornecidas na seção "3. Código inicial base".
+
+2. DESCRIÇÃO DO PROBLEMA:
+A mediana é o valor central em uma lista ordenada de números inteiros. Se o tamanho da lista for par, não há valor central e a mediana é a média dos dois valores centrais.
+
+Por exemplo, para arr = [2,3,4], a mediana é 3.
+Por exemplo, para arr = [2,3], a mediana é (2 + 3) / 2 = 2.5.
+Implemente a classe MedianFinder:
+
+MedianFinder()inicializa o MedianFinderobjeto.
+void addNum(int num)Adiciona o número inteiro numdo fluxo de dados à estrutura de dados.
+double findMedian()Retorna a mediana de todos os elementos até o momento. Respostas com margem de erro de até um determinado intervalo da resposta correta serão aceitas.10^-5
+ 
+
+Exemplo 1:
+
+Entrada
+["MedianFinder", "addNum", "addNum", "findMedian", "addNum", "findMedian"]
+[[], [1], [2], [], [3], []]
+Saída
+[nulo, nulo, nulo, 1.5, nulo, 2.0]
+
+Explicação
+MedianFinder medianFinder = novo MedianFinder();
+medianFinder.addNum(1); // arr = [1]
+medianFinder.addNum(2); // arr = [1, 2]
+medianFinder.findMedian(); // retorna 1,5 (ou seja, (1 + 2) / 2)
+medianFinder.addNum(3); // arr[1, 2, 3]
+medianFinder.findMedian(); // retorna 2.0
+ 
+
+Restrições:
+
+-105 <= num <= 105
+Haverá pelo menos um elemento na estrutura de dados antes de chamar findMedian.
+Na maioria das vezes , serão feitas chamadas para e.5 * 10^4addNumfindMedian
+ 
+
+Seguir:
+
+Se todos os números inteiros do fluxo estiverem no intervalo [0, 1] [0, 100], como você otimizaria sua solução?
+Se 99%todos os números inteiros do fluxo estiverem no intervalo [0, 100], como você otimizaria sua solução?
+
+3. Código inicial base:
+class MedianFinder {
+
+    public MedianFinder() {
+        
+    }
+    
+    public void addNum(int num) {
+        
+    }
+    
+    public double findMedian() {
+        
+    }
+}

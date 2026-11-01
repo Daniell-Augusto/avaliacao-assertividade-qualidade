@@ -1,0 +1,71 @@
+Você é um desenvolvedor profissional em OOP na linguagem Java. Resolva o seguinte problema de programação.
+
+1. Considerações:
+1.1. Retorne exclusivamente o código Java puro, dentro de um único bloco de código Java.
+1.2. Não inclua explicações, saudações, introduções, conclusões ou detalhamento do lógica.
+1.3. Não inclua exemplos de codificação ao final do código.
+1.4. Implemente sua solução seguindo de maneira rigorosa a classe e a assinatura de método fornecidas na seção "3. Código inicial base".
+
+2. DESCRIÇÃO DO PROBLEMA:
+Projete uma estrutura de dados para armazenar a contagem de strings com a capacidade de retornar as strings com contagens mínima e máxima.
+
+Implemente a AllOneclasse:
+
+AllOne()Inicializa o objeto da estrutura de dados.
+inc(String key)Incrementa a contagem da string keyem 1. Se keynão existir na estrutura de dados, insira-a com a contagem 1.
+dec(String key)Decrementa a contagem da string keyem 1. Se a contagem de keyapós 0o decremento for maior que , remove-a da estrutura de dados. É garantido que keyexiste na estrutura de dados antes do decremento.
+getMaxKey()Retorna uma das chaves com a contagem máxima. Se nenhum elemento existir, retorna uma string vazia "".
+getMinKey()Retorna uma das chaves com a menor contagem. Se nenhum elemento existir, retorna uma string vazia "".
+Observe que cada função deve ser executada com O(1)complexidade de tempo média.
+
+ 
+
+Exemplo 1:
+
+Entrada
+["AllOne", "inc", "inc", "getMaxKey", "getMinKey", "inc", "getMaxKey", "getMinKey"]
+[[], ["olá"], ["olá"], [], [], ["leet"], [], []]
+Saída
+[null, null, null, "olá", "olá", null, "olá", "leet"]
+
+Explicação
+AllOne allOne = novo AllOne();
+allOne.inc("olá");
+allOne.inc("olá");
+allOne.getMaxKey(); // retorna "olá"
+allOne.getMinKey(); // retorna "olá"
+allOne.inc("leet");
+allOne.getMaxKey(); // retorna "olá"
+allOne.getMinKey(); // retorna "leet"
+ 
+
+Restrições:
+
+1 <= key.length <= 10
+keyConsiste em letras minúsculas do alfabeto inglês.
+É garantido que, para cada chamada a dec, keyexiste na estrutura de dados.
+Na maioria dos  casos, serão feitas ligações para , , , e.5 * 10^4 inc dec getMaxKey getMinKey
+
+3. Código inicial base:
+class AllOne {
+
+    public AllOne() {
+        
+    }
+    
+    public void inc(String key) {
+        
+    }
+    
+    public void dec(String key) {
+        
+    }
+    
+    public String getMaxKey() {
+        
+    }
+    
+    public String getMinKey() {
+        
+    }
+}

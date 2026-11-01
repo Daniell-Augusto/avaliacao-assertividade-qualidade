@@ -1,0 +1,63 @@
+Você é um desenvolvedor profissional em OOP na linguagem Java. Resolva o seguinte problema de programação.
+
+1. Considerações:
+1.1. Retorne exclusivamente o código Java puro, dentro de um único bloco de código Java.
+1.2. Não inclua explicações, saudações, introduções, conclusões ou detalhamento do lógica.
+1.3. Não inclua exemplos de codificação ao final do código.
+1.4. Implemente sua solução seguindo de maneira rigorosa a classe e a assinatura de método fornecidas na seção "3. Código inicial base".
+
+2. DESCRIÇÃO DO PROBLEMA:
+Implemente a RandomizedSetclasse:
+
+RandomizedSet()Inicializa o RandomizedSetobjeto.
+bool insert(int val)Insere um item valno conjunto se ele não estiver presente. Retorna truese o item não estiver presente, falsecaso contrário, retorna zero.
+bool remove(int val)Remove um item valdo conjunto, se presente. Retorna verdadeiro truese o item estava presente, falsecaso contrário, retorna falso.
+int getRandom()Retorna um elemento aleatório do conjunto atual de elementos (é garantido que pelo menos um elemento exista quando este método for chamado). Cada elemento deve ter a mesma probabilidade de ser retornado.
+Você deve implementar as funções da classe de forma que cada função opere com   complexidade de tempo média . O(1)
+
+ 
+
+Exemplo 1:
+
+Entrada
+["ConjuntoAleatório", "inserir", "remover", "inserir", "obterAleatório", "remover", "inserir", "obterAleatório"]
+[[], [1], [2], [2], [], [1], [2], []]
+Saída
+[nulo, verdadeiro, falso, verdadeiro, 2, verdadeiro, falso, 2]
+
+Explicação
+RandomizedSet randomizedSet = novo RandomizedSet();
+randomizedSet.insert(1); // Insere 1 no conjunto. Retorna verdadeiro se 1 foi inserido com sucesso.
+randomizedSet.remove(2); // Retorna falso, pois 2 não existe no conjunto.
+randomizedSet.insert(2); // Insere 2 no conjunto, retorna verdadeiro. O conjunto agora contém [1,2].
+randomizedSet.getRandom(); // getRandom() deve retornar 1 ou 2 aleatoriamente.
+randomizedSet.remove(1); // Remove 1 do conjunto, retorna verdadeiro. O conjunto agora contém [2].
+randomizedSet.insert(2); // 2 já estava no conjunto, então retorna falso.
+randomizedSet.getRandom(); // Como 2 é o único número no conjunto, getRandom() sempre retornará 2.
+ 
+
+Restrições:
+
+-231 <= val <= 231 - 1
+Na maioria dos casos , serão feitas chamadas para , , e .2 * 105insertremovegetRandom
+Haverá pelo menos um elemento na estrutura de dados quando getRandoma função for chamada.
+
+3. Código inicial base:
+class RandomizedSet {
+
+    public RandomizedSet() {
+        
+    }
+    
+    public boolean insert(int val) {
+        
+    }
+    
+    public boolean remove(int val) {
+        
+    }
+    
+    public int getRandom() {
+        
+    }
+}

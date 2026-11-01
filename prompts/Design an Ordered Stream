@@ -1,0 +1,59 @@
+Você é um desenvolvedor profissional em OOP na linguagem Java. Resolva o seguinte problema de programação.
+
+1. Considerações:
+1.1. Retorne exclusivamente o código Java puro, dentro de um único bloco de código Java.
+1.2. Não inclua explicações, saudações, introduções, conclusões ou detalhamento do lógica.
+1.3. Não inclua exemplos de codificação ao final do código.
+1.4. Implemente sua solução seguindo de maneira rigorosa a classe e a assinatura de método fornecidas na seção "3. Código inicial base".
+
+2. DESCRIÇÃO DO PROBLEMA:
+Há um fluxo de n (idKey, value)pares chegando em ordem arbitrária , onde idKeyé um inteiro entre 1e ne valueé uma string. Nenhum par tem o mesmo id.
+
+Crie um fluxo que retorne os valores em ordem crescente de seus IDs , retornando um bloco (lista) de valores após cada inserção. A concatenação de todos os blocos deve resultar em uma lista dos valores ordenados.
+
+Implemente a OrderedStreamclasse:
+
+OrderedStream(int n)Constrói o fluxo para receber nvalores.
+String[] insert(int idKey, String value)Insere o par (idKey, value)no fluxo e, em seguida, retorna o maior bloco possível dos valores inseridos que aparecem a seguir na ordem.
+ 
+
+Exemplo:
+Entrada
+["OrderedStream", "inserir", "inserir", "inserir", "inserir", "inserir"]
+[[5], [3, "ccccc"], [1, "aaaaa"], [2, "bbbbb"], [5, "eeeee"], [4, "dddddd"]]
+Saída
+[nulo, [], ["aaaaa"], ["bbbbb", "ccccc"], [], ["ddddd", "eeeee"]]
+
+Explicação
+// Observe que os valores ordenados por ID são ["aaaaa", "bbbbb", "ccccc", "ddddd", "eeeee"].
+OrderedStream os = novo OrderedStream(5);
+os.insert(3, "ccccc"); // Insere (3, "ccccc"), retorna [].
+os.insert(1, "aaaaa"); // Insere (1, "aaaaa"), retorna ["aaaaa"].
+os.insert(2, "bbbbb"); // Insere (2, "bbbbb"), retorna ["bbbbb", "ccccc"].
+os.insert(5, "eeeee"); // Insere (5, "eeeee"), retorna [].
+os.insert(4, "ddddd"); // Insere (4, "ddddd"), retorna ["ddddd", "eeeee"].
+// Concatenando todos os fragmentos retornados:
+// [] + ["aaaaa"] + ["bbbbb", "ccccc"] + [] + ["ddddd", "eeeee"] = ["aaaaa", "bbbbb", "ccccc", "ddddd", "eeeee"]
+// O pedido resultante é o mesmo que o pedido acima.
+ 
+
+Restrições:
+
+1 <= n <= 1000
+1 <= id <= n
+value.length == 5
+value Consiste apenas em letras minúsculas.
+Cada chamada insert terá um número único.id.
+nAs chamadas serão feitas exatamente para insert.
+
+3. Código inicial base:
+class OrderedStream {
+
+    public OrderedStream(int n) {
+        
+    }
+    
+    public List<String> insert(int idKey, String value) {
+        
+    }
+}

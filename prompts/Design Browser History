@@ -1,0 +1,68 @@
+Você é um desenvolvedor profissional em OOP na linguagem Java. Resolva o seguinte problema de programação.
+
+1. Considerações:
+1.1. Retorne exclusivamente o código Java puro, dentro de um único bloco de código Java.
+1.2. Não inclua explicações, saudações, introduções, conclusões ou detalhamento do lógica.
+1.3. Não inclua exemplos de codificação ao final do código.
+1.4. Implemente sua solução seguindo de maneira rigorosa a classe e a assinatura de método fornecidas na seção "3. Código inicial base".
+
+2. DESCRIÇÃO DO PROBLEMA:
+Você tem um navegador com uma aba onde você inicia homepagee pode visitar outra url, voltar no histórico número stepsou avançar no histórico número steps.
+
+Implemente a BrowserHistoryclasse:
+
+BrowserHistory(string homepage)Inicializa o objeto com o nome homepage do navegador.
+void visit(string url) Visitas  urlda página atual. Isso limpa todo o histórico anterior.
+string back(int steps) Retroceda stepsno histórico. Se você só puder retornar xpassos no histórico e steps > x, você retornará apenas xpassos. Retorne o estado atual url após retroceder no máximo steps .
+string forward(int steps) Avance stepsna história. Se você só puder avançar xpassos na história e steps > x, você avançará apenas  xpassos. Retorne o estado atual após avançar no máximourl  passos na história . steps
+ 
+
+Exemplo:
+
+Entrada:
+["Histórico do navegador","visitar","visitar","visitar","voltar","voltar","avançar","visitar","avançar","voltar","voltar"]
+[["leetcode.com"],["google.com"],["facebook.com"],["youtube.com"],[1],[1],[1],["linkedin.com"],[2],[2],[7]]
+Saída:
+[nulo,nulo,nulo,nulo,"facebook.com","google.com","facebook.com",nulo,"linkedin.com","google.com","leetcode.com"]
+
+Explicação:
+BrowserHistory browserHistory = new BrowserHistory("leetcode.com");
+browserHistory.visit("google.com"); // Você está em "leetcode.com". Visite "google.com"
+browserHistory.visit("facebook.com"); // Você está em "google.com". Visite "facebook.com"
+browserHistory.visit("youtube.com"); // Você está em "facebook.com". Visite "youtube.com"
+browserHistory.back(1); // Você está em "youtube.com", volte para "facebook.com" return "facebook.com"
+browserHistory.back(1); // Você está em "facebook.com", volte para "google.com" return "google.com"
+browserHistory.forward(1); // Você está em "google.com", avance para "facebook.com" return "facebook.com"
+browserHistory.visit("linkedin.com"); // Você está em "facebook.com". Visite "linkedin.com"
+browserHistory.forward(2); // Você está em "linkedin.com", você não pode avançar nenhum passo.
+browserHistory.back(2); // Você está em "linkedin.com", volte duas etapas para "facebook.com" e depois para "google.com". return "google.com"
+browserHistory.back(7); // Você está em "google.com", você só pode voltar um passo para "leetcode.com". return "leetcode.com"
+ 
+
+Restrições:
+
+1 <= homepage.length <= 20
+1 <= url.length <= 20
+1 <= steps <= 100
+homepagee urlconsistem em '.' ou letras minúsculas do alfabeto inglês.
+Na maioria dos casos 5000 , serão feitas chamadas para visit, back, e forward.
+
+3. Código inicial base:
+class BrowserHistory {
+
+    public BrowserHistory(String homepage) {
+        
+    }
+    
+    public void visit(String url) {
+        
+    }
+    
+    public String back(int steps) {
+        
+    }
+    
+    public String forward(int steps) {
+        
+    }
+}

@@ -1,0 +1,72 @@
+Você é um desenvolvedor profissional em OOP na linguagem Java. Resolva o seguinte problema de programação.
+
+1. Considerações:
+1.1. Retorne exclusivamente o código Java puro, dentro de um único bloco de código Java.
+1.2. Não inclua explicações, saudações, introduções, conclusões ou detalhamento do lógica.
+1.3. Não inclua exemplos de codificação ao final do código.
+1.4. Implemente sua solução seguindo de maneira rigorosa a classe e a assinatura de método fornecidas na seção "3. Código inicial base".
+
+2. DESCRIÇÃO DO PROBLEMA:
+Existe um caixa eletrônico que armazena notas de 51 20, 2 50, 1003 200e 5004 dólares. Inicialmente, o caixa eletrônico está vazio. O usuário pode usar a máquina para depositar ou sacar qualquer quantia em dinheiro.
+
+Ao efetuar um saque, a máquina prioriza o uso de notas de maior valor.
+
+Por exemplo, se você quiser sacar dinheiro $300e houver 2 $50notas de 1, 1 $1002 e 1 $2003, a máquina usará as notas de 1 $100e $2003.
+No entanto, se você tentar fazer um saque $600e houver 3 $200notas 1 $500de banco no lugar de outras notas, a solicitação de saque será rejeitada, pois a máquina tentará primeiro usar as $500notas de banco restantes e, em seguida, não conseguirá usar as notas restantes para completar o saque $100. Observe que a máquina não está autorizada a usar $200notas de banco no lugar de $500outras notas de banco.
+Implemente a classe ATM:
+
+ATM()Inicializa o objeto ATM.
+void deposit(int[] banknotesCount)Deposita novas notas bancárias na ordem $20, $50, $100, $200, e $500.
+int[] withdraw(int amount)Retorna um array com o comprimento 5correspondente ao número de notas que serão entregues ao usuário na ordem $20, $50, $100, $200, e $500, e atualiza o número de notas no caixa eletrônico após o saque. Retorna [-1]se não for possível ( nesse caso, não saque nenhuma nota).
+ 
+
+Exemplo 1:
+
+Entrada
+["ATM", "depositar", "sacar", "depositar", "sacar", "sacar"]
+[[], [[0,0,1,2,1]], [600], [[0,1,0,1,1]], [600], [550]]
+Saída
+[nulo, nulo, [0,0,1,0,1], nulo, [-1], [0,1,0,0,1]]
+
+Explicação
+ATM atm = novo ATM();
+atm.deposit([0,0,1,2,1]); // Deposita 1 nota de $100, 2 notas de $200,
+                          // e uma nota de 500 dólares.
+atm.withdraw(600); // Retorna [0,0,1,0,1]. A máquina usa 1 nota de $100
+                          // e 1 nota de 500 dólares. As notas restantes no
+                          // máquinas são [0,0,0,2,0].
+atm.deposit([0,1,0,1,1]); // Deposita 1 nota de $50, 1 de $200 e 1 de $500.
+                          // As notas na máquina são agora [0,1,0,3,1].
+atm.withdraw(600); // Retorna [-1]. A máquina tentará usar uma nota de $500.
+                          // e então não conseguir completar os 100 dólares restantes,
+                          // Portanto, o pedido de saque será rejeitado.
+                          // Como o pedido foi rejeitado, o número de notas bancárias
+                          // na máquina não é modificado.
+atm.withdraw(550); // Retorna [0,1,0,0,1]. A máquina usa 1 nota de $50
+                          // e uma nota de 500 dólares.
+ 
+
+Restrições:
+
+banknotesCount.length == 5
+0 <= banknotesCount[i] <= 10^9
+1 <= amount <= 10^9
+No máximo, serão feitas 5000chamadas no totalwithdraw para e deposit.
+Será feita pelo menos umawithdraw chamada para cada função e deposit.
+A soma de banknotesCount[i]todos os depósitos não excede 10^9
+
+3. Código inicial base:
+class ATM {
+
+    public ATM() {
+        
+    }
+    
+    public void deposit(int[] banknotesCount) {
+        
+    }
+    
+    public int[] withdraw(int amount) {
+        
+    }
+}

@@ -1,0 +1,52 @@
+Você é um desenvolvedor profissional em OOP na linguagem Java. Resolva o seguinte problema de programação.
+
+1. Considerações:
+1.1. Retorne exclusivamente o código Java puro, dentro de um único bloco de código Java.
+1.2. Não inclua explicações, saudações, introduções, conclusões ou detalhamento do lógica.
+1.3. Não inclua exemplos de codificação ao final do código.
+1.4. Implemente sua solução seguindo de maneira rigorosa a classe e a assinatura de método fornecidas na seção "3. Código inicial base".
+
+2. DESCRIÇÃO DO PROBLEMA:
+Você tem uma RecentCounterclasse que conta o número de solicitações recentes dentro de um determinado período de tempo.
+
+Implemente a RecentCounterclasse:
+
+RecentCounter()Inicializa o contador com zero solicitações recentes.
+int ping(int t)Adiciona uma nova solicitação no instante t, onde trepresenta algum instante em milissegundos, e retorna o número de solicitações que ocorreram no intervalo inclusivo [t - 3000, t], ou seja, a nova solicitação mais todas as solicitações anteriores que sejam no máximo 3000milissegundos mais antigas.
+É garantido que cada chamada a ` pinguse` utiliza um valor estritamente maior de `do tque` a chamada anterior.
+
+ 
+
+Exemplo 1:
+
+Entrada
+["RecentCounter", "ping", "ping", "ping", "ping"]
+[[], [1], [100], [3001], [3002]]
+Saída
+[nulo, 1, 2, 3, 3]
+
+Explicação
+RecentCounter recentCounter = new RecentCounter();
+recentCounter.ping(1); // requests = [ 1 ], range is [-2999,1], return 1
+recentCounter.ping(100); // requests = [ 1 , 100 ], range is [-2900,100], return 2
+recentCounter.ping(3001); // requests = [ 1 , 100 , 3001 ], range is [1,3001], return 3
+recentCounter.ping(3002); // requests = [1, 100 , 3001 , 3002 ], range is [2, 3002], return 3
+ 
+
+Restrições:
+
+1 <= t <= 109
+Cada caso de teste será chamado pingcom valores estritamente crescentest de .
+Na maioria das vezes, as chamadas serão feitas para .104ping
+
+3. Código inicial base:
+class RecentCounter {
+
+    public RecentCounter() {
+        
+    }
+    
+    public int ping(int t) {
+        
+    }
+}

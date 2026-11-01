@@ -1,0 +1,76 @@
+Você é um desenvolvedor profissional em OOP na linguagem Java. Resolva o seguinte problema de programação.
+
+1. Considerações:
+1.1. Retorne exclusivamente o código Java puro, dentro de um único bloco de código Java.
+1.2. Não inclua explicações, saudações, introduções, conclusões ou detalhamento do lógica.
+1.3. Não inclua exemplos de codificação ao final do código.
+1.4. Implemente sua solução seguindo de maneira rigorosa a classe e a assinatura de método fornecidas na seção "3. Código inicial base".
+
+2. DESCRIÇÃO DO PROBLEMA:
+Projete e implemente uma estrutura de dados para um cache de itens menos frequentemente usados ​​(LFU) .
+
+Implemente a LFUCacheclasse:
+
+LFUCache(int capacity)Inicializa o objeto com o valor capacityda estrutura de dados.
+int get(int key)Obtém o valor de keyse keyexistir no cache. Caso contrário, retorna -1.
+void put(int key, int value)Atualize o valor de `is` keyse presente, ou insira `is` keyse ainda não estiver presente. Quando o cache atingir seu limite capacity, ele deverá invalidar e remover a chave menos usada antes de inserir um novo item. Para este problema, quando houver um empate (ou seja, duas ou mais chaves com a mesma frequência), a chave menos usada recentemente key será invalidada.
+Para determinar a chave menos utilizada, um contador de usos é mantido para cada chave no cache. A chave com o menor contador de usos é a chave menos utilizada.
+
+Quando uma chave é inserida no cache pela primeira vez, seu contador de uso é zerado 1(devido à putoperação). O contador de uso de uma chave no cache é incrementado sempre que uma operação de inserção getou putremoção é executada nela.
+
+As funções  get e  put devem ser executadas com O(1)complexidade de tempo média.
+
+ 
+
+Exemplo 1:
+
+Entrada
+["LFUCache", "put", "put", "get", "put", "get", "get", "put", "get", "get", "get"]
+[[2], [1, 1], [2, 2], [1], [3, 3], [2], [3], [4, 4], [1], [3], [4]]
+Saída
+[nulo, nulo, nulo, 1, nulo, -1, 3, nulo, -1, 3, 4]
+
+Explicação
+// cnt(x) = o contador de uso para a chave x
+// cache=[] mostrará a última ordem usada para desempates (o elemento mais à esquerda é o mais recente)
+LFUCache lfu = novo LFUCache(2);
+ifu.put(1, 1); //cache=[1,_], cnt(1)=1
+ifu.put(2, 2); //cache=[2,1], cnt(2)=1, cnt(1)=1
+lfu.get(1); // retorna 1
+                 // cache=[1,2], cnt(2)=1, cnt(1)=2
+lfu.put(3, 3); // 2 é a chave LFU porque cnt(2)=1 é o menor, invalide 2.
+                 // cache=[3,1], cnt(3)=1, cnt(1)=2
+lfu.get(2); // retorna -1 (não encontrado)
+lfu.get(3); // retorna 3
+                 // cache=[3,1], cnt(3)=2, cnt(1)=2
+lfu.put(4, 4); // Ambos 1 e 3 têm a mesma contagem, mas 1 é LRU, invalide 1.
+                 // cache=[4,3], cnt(4)=1, cnt(3)=2
+lfu.get(1); // retorna -1 (não encontrado)
+lfu.get(3); // retorna 3
+                 // cache=[3,4], cnt(4)=1, cnt(3)=3
+lfu.get(4); // retorna 4
+                 // cache=[4,3], cnt(4)=2, cnt(3)=3
+ 
+
+Restrições:
+
+1 <= capacity <= 104
+0 <= key <= 105
+0 <= value <= 109
+Na maioria das vezes  , serão feitas chamadas para e .2 * 105getput
+
+3. Código inicial base:
+class LFUCache {
+
+    public LFUCache(int capacity) {
+        
+    }
+    
+    public int get(int key) {
+        
+    }
+    
+    public void put(int key, int value) {
+        
+    }
+}

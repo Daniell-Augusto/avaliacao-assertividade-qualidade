@@ -1,0 +1,63 @@
+Você é um desenvolvedor profissional em OOP na linguagem Java. Resolva o seguinte problema de programação.
+
+1. Considerações:
+1.1. Retorne exclusivamente o código Java puro, dentro de um único bloco de código Java.
+1.2. Não inclua explicações, saudações, introduções, conclusões ou detalhamento do lógica.
+1.3. Não inclua exemplos de codificação ao final do código.
+1.4. Implemente sua solução seguindo de maneira rigorosa a classe e a assinatura de método fornecidas na seção "3. Código inicial base".
+
+2. DESCRIÇÃO DO PROBLEMA:
+Projete uma estrutura de dados que siga as restrições de um cache LRU (Least Recently Used - Menos Recentemente Usado) .
+
+Implemente a LRUCacheclasse:
+
+LRUCache(int capacity)Inicialize o cache LRU com tamanho positivocapacity .
+int get(int key)Retorna o valor da chave keyse ela existir, caso contrário retorna -1.
+void put(int key, int value)Atualize o valor de `is` keyse ele keyexistir. Caso contrário, adicione o key-valuepar ao cache. Se o número de chaves exceder o limite capacitydesta operação, remova a chave menos recentemente usada.
+As funções gete putdevem ser executadas com O(1)complexidade de tempo média.
+
+ 
+
+Exemplo 1:
+
+Entrada
+["LRUCache", "put", "put", "get", "put", "get", "put", "get", "get", "get"]
+[[2], [1, 1], [2, 2], [1], [3, 3], [2], [4, 4], [1], [3], [4]]
+Saída
+[nulo, nulo, nulo, 1, nulo, -1, nulo, -1, 3, 4]
+
+Explicação
+LRUCache lRUCache = novo LRUCache(2);
+lRUCache.put(1, 1); // cache é {1=1}
+lRUCache.put(2, 2); // o cache é {1=1, 2=2}
+lRUCache.get(1); // retorna 1
+lRUCache.put(3, 3); // A chave LRU era 2, remove a chave 2, o cache é {1=1, 3=3}
+lRUCache.get(2); // retorna -1 (não encontrado)
+lRUCache.put(4, 4); // A chave LRU era 1, remove a chave 1, o cache é {4=4, 3=3}
+lRUCache.get(1); // retorna -1 (não encontrado)
+lRUCache.get(3); // retorna 3
+lRUCache.get(4); // retorna 4
+ 
+
+Restrições:
+
+1 <= capacity <= 3000
+0 <= key <= 104
+0 <= value <= 105
+Na maioria das vezes , serão feitas chamadas para e .2 * 105getput
+
+3. Código inicial base:
+class LRUCache {
+
+    public LRUCache(int capacity) {
+        
+    }
+    
+    public int get(int key) {
+        
+    }
+    
+    public void put(int key, int value) {
+        
+    }
+}

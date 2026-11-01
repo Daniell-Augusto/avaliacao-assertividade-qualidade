@@ -1,0 +1,46 @@
+Você é um desenvolvedor profissional em OOP na linguagem Java. Resolva o seguinte problema de programação.
+
+1. Considerações:
+1.1. Retorne exclusivamente o código Java puro, dentro de um único bloco de código Java.
+1.2. Não inclua explicações, saudações, introduções, conclusões ou detalhamento do lógica.
+1.3. Não inclua exemplos de codificação ao final do código.
+1.4. Implemente sua solução seguindo de maneira rigorosa a classe e a assinatura de método fornecidas na seção "3. Código inicial base".
+
+2. DESCRIÇÃO DO PROBLEMA:
+Projete um sistema de estacionamento para um estacionamento. O estacionamento possui três tipos de vagas: grandes, médias e pequenas, com um número fixo de vagas para cada tamanho.
+
+Implemente a ParkingSystemclasse:
+
+ParkingSystem(int big, int medium, int small)Inicializa o objeto da ParkingSystemclasse. O número de vagas para cada lugar de estacionamento é fornecido como parte do construtor.
+bool addCar(int carType)Verifica se há uma vaga disponível carTypepara o carro que deseja entrar no estacionamento. As vagas carTypepodem ser de três tipos: grande, média ou pequena, representadas por 1, 2, e 3respectivamente. Um carro só pode estacionar em uma vaga do seu tamanhocarType . Se não houver vaga disponível, retorna false; caso contrário, estaciona o carro na vaga correspondente e retorna true.
+ 
+Exemplo 1:
+Entrada
+["SistemaDeEstacionamento", "adicionarCarro", "adicionarCarro", "adicionarCarro", "adicionarCarro"]
+[[1, 1, 0], [1], [2], [3], [1]]
+Saída
+[nulo, verdadeiro, verdadeiro, falso, falso]
+
+Explicação
+SistemaEstacionamento sistemaEstacionamento = novo SistemaEstacionamento(1, 1, 0);
+parkingSystem.addCar(1); // retorna verdadeiro porque há 1 vaga disponível para um carro grande
+parkingSystem.addCar(2); // retorna verdadeiro porque há 1 vaga disponível para um carro médio
+parkingSystem.addCar(3); // retorna falso porque não há vaga disponível para um carro pequeno
+parkingSystem.addCar(1); // retorna falso porque não há vaga disponível para um carro grande. Ela já está ocupada. 
+
+Restrições:
+0 <= big, medium, small <= 1000
+carTypeé 1, 2ou3
+Na maioria 1000das chamadas, serão feitas paraaddCar
+
+3. Código inicial base:
+class ParkingSystem {
+
+    public ParkingSystem(int big, int medium, int small) {
+        
+    }
+    
+    public boolean addCar(int carType) {
+        
+    }
+}

@@ -1,0 +1,71 @@
+Você é um desenvolvedor profissional em OOP na linguagem Java. Resolva o seguinte problema de programação.
+
+1. Considerações:
+1.1. Retorne exclusivamente o código Java puro, dentro de um único bloco de código Java.
+1.2. Não inclua explicações, saudações, introduções, conclusões ou detalhamento do lógica.
+1.3. Não inclua exemplos de codificação ao final do código.
+1.4. Implemente sua solução seguindo de maneira rigorosa a classe e a assinatura de método fornecidas na seção "3. Código inicial base".
+
+2. DESCRIÇÃO DO PROBLEMA:
+Projete uma pilha que suporte as operações de push, pop, top e recuperação do elemento mínimo em tempo constante.
+
+Implemente a MinStackclasse:
+
+MinStack()Inicializa o objeto de pilha.
+void push(int value)Empurra o elemento valuepara a pilha.
+void pop()Remove o elemento do topo da pilha.
+int top()Obtém o elemento do topo da pilha.
+int getMin()Recupera o elemento mínimo na pilha.
+Você deve implementar uma solução com O(1)complexidade de tempo para cada função.
+
+ 
+
+Exemplo 1:
+
+Entrada
+["MinStack","push","push","push","getMin","pop","top","getMin"]
+[[],[-2],[0],[-3],[],[],[],[]]
+
+Saída
+[null,null,null,null,-3,null,0,-2]
+
+Explicação
+MinStack minStack = new MinStack();
+minStack.push(-2);
+minStack.push(0);
+minStack.push(-3);
+minStack.getMin(); //retorna -3
+minStack.pop();
+minStack.top(); // retorna 0
+minStack.getMin(); //retorna -2
+ 
+
+Restrições:
+
+-231 <= val <= 231 - 1
+Os métodos pope operações topserão getMinsempre chamados em pilhas não vazias .
+Na maioria dos casos, serão feitas ligações para , , , e .3 * 104pushpoptopgetMin
+
+3. Código inicial base:
+class MinStack {
+
+    public MinStack() {
+        
+    }
+    
+    public void push(int value) {
+        
+    }
+    
+    public void pop() {
+        
+    }
+    
+    public int top() {
+        
+    }
+    
+    public int getMin() {
+        
+    }
+}

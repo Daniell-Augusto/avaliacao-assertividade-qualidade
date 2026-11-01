@@ -1,0 +1,61 @@
+Você é um desenvolvedor profissional em OOP na linguagem Java. Resolva o seguinte problema de programação.
+
+1. Considerações:
+1.1. Retorne exclusivamente o código Java puro, dentro de um único bloco de código Java.
+1.2. Não inclua explicações, saudações, introduções, conclusões ou detalhamento do lógica.
+1.3. Não inclua exemplos de codificação ao final do código.
+1.4. Implemente sua solução seguindo de maneira rigorosa a classe e a assinatura de método fornecidas na seção "3. Código inicial base".
+
+2. DESCRIÇÃO DO PROBLEMA:
+Dada uma string s, retorne se ela sé um número válido .
+
+Por exemplo, todos os seguintes são números válidos: "2", "0089", "-0.1", "+3.14", "4.", "-.9", "2e10", "-90E3", "3e+7", "+6e-1", "53.5e93", "-123.456e789", enquanto os seguintes não são números válidos: "abc", "1a", "1e", "e3", "99e2.5", "--6", "-+3", "95a54e53".
+
+Formalmente, um  número válido é definido usando uma das seguintes definições:
+
+Um número inteiro seguido por um expoente opcional .
+Um número decimal seguido de um expoente opcional .
+Um número inteiro é definido com um sinal opcional '-' ou '+'seguido por dígitos .
+
+Um número decimal é definido com um sinal opcional '-' ou '+'seguido por uma das seguintes definições:
+
+Dígitos seguidos de um ponto '.' .
+Dígitos seguidos de um ponto '.' , seguidos de dígitos .
+Um ponto '.' seguido de dígitos .
+Um expoente é definido com uma notação de expoente 'e' ou 'E'seguido por um número inteiro .
+
+Os dígitos são definidos como um ou mais dígitos.
+
+ 
+
+Exemplo 1:
+
+Entrada: s = "0"
+
+Saída: verdadeiro
+
+Exemplo 2:
+
+Entrada: s = "e"
+
+Saída: falso
+
+Exemplo 3:
+
+Entrada: s = "."
+
+Saída: falso
+
+ 
+
+Restrições:
+
+1 <= s.length <= 20
+sconsiste apenas em letras inglesas (maiúsculas e minúsculas), dígitos ( 0-9), mais '+', menos '-', ou ponto '.'.
+
+3. Código inicial base:
+class Solution {
+    public boolean isNumber(String s) {
+        
+    }
+}
