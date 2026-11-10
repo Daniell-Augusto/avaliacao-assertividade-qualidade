@@ -1,121 +1,121 @@
-ID,Nome,Dificuldade,IA Avaliada,Status LeetCode,Testes Passados,Tempo (ms),Memória (MB),Ciclomática,Cognitiva,Metodos_Funcoes,Instrucoes_Statements
-1603,Design Parking System,Fácil,Claude,-,-,-,-,5,2,2,5
-1603,Design Parking System,Fácil,Gemini,-,-,-,-,3,1,2,5
-1603,Design Parking System,Fácil,Gemma,-,-,-,-,3,1,2,5
-1603,Design Parking System,Fácil,Mistral,-,-,-,-,3,1,2,8
-705,Design HashSet,Fácil,Claude,-,-,-,-,13,13,6,29
-705,Design HashSet,Fácil,Gemini,-,-,-,-,6,2,4,10
-705,Design HashSet,Fácil,Gemma,-,-,-,-,13,13,6,30
-705,Design HashSet,Fácil,Mistral,-,-,-,-,13,13,6,29
-706,Design HashMap,Fácil,Claude,-,-,-,-,13,13,6,31
-706,Design HashMap,Fácil,Gemini,-,-,-,-,13,13,6,32
-706,Design HashMap,Fácil,Gemma,-,-,-,-,13,13,6,32
-706,Design HashMap,Fácil,Mistral,-,-,-,-,13,13,6,32
-225,Implement Stack using Queues,Fácil,Claude,-,-,-,-,6,1,5,11
-225,Implement Stack using Queues,Fácil,Gemini,-,-,-,-,6,1,5,8
-225,Implement Stack using Queues,Fácil,Gemma,-,-,-,-,6,1,5,11
-225,Implement Stack using Queues,Fácil,Mistral,-,-,-,-,6,1,5,7
-232,Implement Queue using Stacks,Fácil,Claude,-,-,-,-,9,4,6,11
-232,Implement Queue using Stacks,Fácil,Gemini,-,-,-,-,9,4,6,11
-232,Implement Queue using Stacks,Fácil,Gemma,-,-,-,-,9,4,6,11
-232,Implement Queue using Stacks,Fácil,Mistral,-,-,-,-,9,4,6,11
-933,Number of Recent Calls,Fácil,Claude,-,-,-,-,3,1,2,5
-933,Number of Recent Calls,Fácil,Gemini,-,-,-,-,3,1,2,5
-933,Number of Recent Calls,Fácil,Gemma,-,-,-,-,4,2,2,5
-933,Number of Recent Calls,Fácil,Mistral,-,-,-,-,3,1,2,4
-1656,Design an Ordered Stream,Fácil,Claude,-,-,-,-,4,2,2,8
-1656,Design an Ordered Stream,Fácil,Gemini,-,-,-,-,4,2,2,8
-1656,Design an Ordered Stream,Fácil,Gemma,-,-,-,-,4,2,2,8
-1656,Design an Ordered Stream,Fácil,Mistral,-,-,-,-,4,2,2,8
-1470,Shuffle the Array,Fácil,Claude,-,-,-,-,2,1,1,5
-1470,Shuffle the Array,Fácil,Gemini,-,-,-,-,2,1,1,5
-1470,Shuffle the Array,Fácil,Gemma,-,-,-,-,2,1,1,5
-1470,Shuffle the Array,Fácil,Mistral,-,-,-,-,2,1,1,6
-1512,Number of Good Pairs,Fácil,Claude,-,-,-,-,2,1,1,7
-1512,Number of Good Pairs,Fácil,Gemini,-,-,-,-,2,1,1,7
-1512,Number of Good Pairs,Fácil,Gemma,-,-,-,-,2,1,1,7
-1512,Number of Good Pairs,Fácil,Mistral,-,-,-,-,2,1,1,7
-344,Reverse String,Fácil,Claude,-,-,-,-,2,1,1,8
-344,Reverse String,Fácil,Gemini,-,-,-,-,2,1,1,8
-344,Reverse String,Fácil,Gemma,-,-,-,-,2,1,1,8
-344,Reverse String,Fácil,Mistral,-,-,-,-,2,1,1,8
-155,Min Stack,Médio,Claude,-,-,-,-,8,3,5,10
-155,Min Stack,Médio,Gemini,-,-,-,-,9,5,5,11
-155,Min Stack,Médio,Gemma,-,-,-,-,8,3,5,10
-155,Min Stack,Médio,Mistral,-,-,-,-,7,2,5,13
-146,LRU Cache,Médio,Claude,-,-,-,-,9,3,6,33
-146,LRU Cache,Médio,Gemini,-,-,-,-,4,0,4,5
-146,LRU Cache,Médio,Gemma,-,-,-,-,11,5,8,34
-146,LRU Cache,Médio,Mistral,-,-,-,-,10,3,7,33
-1472,Design Browser History,Médio,Claude,-,-,-,-,5,2,4,13
-1472,Design Browser History,Médio,Gemini,-,-,-,-,5,1,4,11
-1472,Design Browser History,Médio,Gemma,-,-,-,-,5,1,4,11
-1472,Design Browser History,Médio,Mistral,-,-,-,-,5,2,4,13
-1396,Design Underground System,Médio,Claude,-,-,-,-,9,3,5,17
-1396,Design Underground System,Médio,Gemini,-,-,-,-,10,6,6,21
-1396,Design Underground System,Médio,Gemma,-,-,-,-,7,2,6,18
-1396,Design Underground System,Médio,Mistral,-,-,-,-,7,2,6,15
-622,Design Circular Queue,Médio,Claude,-,-,-,-,11,4,7,22
-622,Design Circular Queue,Médio,Gemini,-,-,-,-,13,7,7,29
-622,Design Circular Queue,Médio,Gemma,-,-,-,-,11,4,7,24
-622,Design Circular Queue,Médio,Mistral,-,-,-,-,11,4,7,20
-641,Design Circular Deque,Médio,Claude,-,-,-,-,15,6,9,32
-641,Design Circular Deque,Médio,Gemini,-,-,-,-,15,6,9,35
-641,Design Circular Deque,Médio,Gemma,-,-,-,-,15,6,9,35
-641,Design Circular Deque,Médio,Mistral,-,-,-,-,15,6,9,31
-380,Insert Delete GetRandom O(1),Médio,Claude,-,-,-,-,6,2,4,19
-380,Insert Delete GetRandom O(1),Médio,Gemini,-,-,-,-,6,2,4,18
-380,Insert Delete GetRandom O(1),Médio,Gemma,-,-,-,-,6,2,4,18
-380,Insert Delete GetRandom O(1),Médio,Mistral,-,-,-,-,6,2,4,18
-208,Implement Trie,Médio,Claude,-,-,-,-,10,7,5,18
-208,Implement Trie,Médio,Gemini,-,-,-,-,10,9,4,25
-208,Implement Trie,Médio,Gemma,-,-,-,-,10,7,5,18
-208,Implement Trie,Médio,Mistral,-,-,-,-,10,6,5,15
-211,Design Add and Search Words Data Structure,Médio,Claude,-,-,-,-,12,12,4,21
-211,Design Add and Search Words Data Structure,Médio,Gemini,-,-,-,-,12,13,4,22
-211,Design Add and Search Words Data Structure,Médio,Gemma,-,-,-,-,12,13,4,21
-211,Design Add and Search Words Data Structure,Médio,Mistral,-,-,-,-,12,12,4,21
-901,Online Stock Span,Médio,Claude,-,-,-,-,4,2,2,6
-901,Online Stock Span,Médio,Gemini,-,-,-,-,4,2,2,6
-901,Online Stock Span,Médio,Gemma,-,-,-,-,5,2,3,8
-901,Online Stock Span,Médio,Mistral,-,-,-,-,4,2,2,6
-1381,Design a Stack With Increment Operation,Médio,Claude,-,-,-,-,8,4,4,19
-1381,Design a Stack With Increment Operation,Médio,Gemini,-,-,-,-,8,4,4,18
-1381,Design a Stack With Increment Operation,Médio,Gemma,-,-,-,-,8,4,4,18
-1381,Design a Stack With Increment Operation,Médio,Mistral,-,-,-,-,7,3,4,10
-1670,Design Front Middle Back Queue,Médio,Claude,-,-,-,-,18,12,8,32
-1670,Design Front Middle Back Queue,Médio,Gemini,-,-,-,-,20,15,8,38
-1670,Design Front Middle Back Queue,Médio,Gemma,-,-,-,-,18,12,9,36
-1670,Design Front Middle Back Queue,Médio,Mistral,-,-,-,-,16,9,10,53
-2241,Design an ATM Machine,Médio,Claude,-,-,-,-,7,4,3,14
-2241,Design an ATM Machine,Médio,Gemini,-,-,-,-,7,5,3,17
-2241,Design an ATM Machine,Médio,Gemma,-,-,-,-,7,4,3,16
-2241,Design an ATM Machine,Médio,Mistral,-,-,-,-,7,4,3,14
-12,Integer to Roman,Médio,Claude,-,-,-,-,4,4,1,8
-12,Integer to Roman,Médio,Gemini,-,-,-,-,4,4,1,8
-12,Integer to Roman,Médio,Gemma,-,-,-,-,3,3,1,8
-12,Integer to Roman,Médio,Mistral,-,-,-,-,4,4,1,8
-43,Multiply Strings,Médio,Claude,-,-,-,-,8,8,1,19
-43,Multiply Strings,Médio,Gemini,-,-,-,-,7,8,1,16
-43,Multiply Strings,Médio,Gemma,-,-,-,-,9,10,1,18
-43,Multiply Strings,Médio,Mistral,-,-,-,-,7,7,1,19
-460,LFU Cache,Difícil,Claude,-,-,-,-,13,9,4,38
-460,LFU Cache,Difícil,Gemini,-,-,-,-,18,9,9,53
-460,LFU Cache,Difícil,Gemma,-,-,-,-,18,7,9,54
-460,LFU Cache,Difícil,Mistral,-,-,-,-,19,9,10,53
-432,All O`one Data Structure,Difícil,Claude,-,-,-,-,18,13,8,49
-432,All O`one Data Structure,Difícil,Gemini,-,-,-,-,21,21,9,61
-432,All O`one Data Structure,Difícil,Gemini,-,-,-,-,21,21,9,61
-432,All O`one Data Structure,Difícil,Mistral,-,-,-,-,24,29,8,65
-295,Find Median from Data Stream,Difícil,Claude,-,-,-,-,5,2,3,9
-295,Find Median from Data Stream,Difícil,Gemini,-,-,-,-,8,7,3,12
-295,Find Median from Data Stream,Difícil,Gemma,-,-,-,-,5,2,3,9
-295,Find Median from Data Stream,Difícil,Mistral,-,-,-,-,8,6,3,12
-352,Data Stream as Disjoint Intervals,Difícil,Claude,-,-,-,-,12,10,3,25
-352,Data Stream as Disjoint Intervals,Difícil,Gemini,-,-,-,-,13,9,3,22
-352,Data Stream as Disjoint Intervals,Difícil,Gemma,-,-,-,-,12,10,3,20
-352,Data Stream as Disjoint Intervals,Difícil,Mistral,-,-,-,-,13,9,3,20
-65,Valid Number,Difícil,Claude,-,-,-,-,17,29,1,26
-65,Valid Number,Difícil,Gemini,-,-,-,-,15,21,1,21
-65,Valid Number,Difícil,Gemma,-,-,-,-,15,21,1,21
-65,Valid Number,Difícil,Mistral,-,-,-,-,16,22,1,23
+ID,Nome,Dificuldade,IA Avaliada,Status LeetCode,Testes Passados,Ciclomática,Cognitiva,Metodos_Funcoes,Instrucoes_Statements
+1603,Design Parking System,Fácil,Claude,Accepted,102 / 102,5,2,2,5
+1603,Design Parking System,Fácil,Gemini,Accepted,102 / 102,3,1,2,5
+1603,Design Parking System,Fácil,Gemma,Accepted,102 / 102,3,1,2,5
+1603,Design Parking System,Fácil,Mistral,Accepted,102 / 102,3,1,2,8
+705,Design HashSet,Fácil,Claude,Accepted,29 / 29,13,13,6,29
+705,Design HashSet,Fácil,Gemini,Accepted,29 / 29,6,2,4,10
+705,Design HashSet,Fácil,Gemma,Accepted,29 / 29,13,13,6,30
+705,Design HashSet,Fácil,Mistral,Accepted,29 / 29,13,13,6,29
+706,Design HashMap,Fácil,Claude,Accepted,39 / 39,13,13,6,31
+706,Design HashMap,Fácil,Gemini,Accepted,39 / 39,13,13,6,32
+706,Design HashMap,Fácil,Gemma,Accepted,39 / 39,13,13,6,32
+706,Design HashMap,Fácil,Mistral,Accepted,39 / 39,13,13,6,32
+225,Implement Stack using Queues,Fácil,Claude,Accepted,22 / 22,6,1,5,11
+225,Implement Stack using Queues,Fácil,Gemini,Accepted,22 / 22,6,1,5,8
+225,Implement Stack using Queues,Fácil,Gemma,Accepted,22 / 22,6,1,5,11
+225,Implement Stack using Queues,Fácil,Mistral,Accepted,22 / 22,6,1,5,7
+232,Implement Queue using Stacks,Fácil,Claude,Accepted,23 / 23,9,4,6,11
+232,Implement Queue using Stacks,Fácil,Gemini,Accepted,23 / 23,9,4,6,11
+232,Implement Queue using Stacks,Fácil,Gemma,Accepted,23 / 23,9,4,6,11
+232,Implement Queue using Stacks,Fácil,Mistral,Accepted,23 / 23,9,4,6,11
+933,Number of Recent Calls,Fácil,Claude,Accepted,68 / 68,3,1,2,5
+933,Number of Recent Calls,Fácil,Gemini,Accepted,68 / 68,3,1,2,5
+933,Number of Recent Calls,Fácil,Gemma,Accepted,68 / 68,4,2,2,5
+933,Number of Recent Calls,Fácil,Mistral,Accepted,68 / 68,3,1,2,4
+1656,Design an Ordered Stream,Fácil,Claude,Accepted,101 / 101,4,2,2,8
+1656,Design an Ordered Stream,Fácil,Gemini,Accepted,101 / 101,4,2,2,8
+1656,Design an Ordered Stream,Fácil,Gemma,Accepted,101 / 101,4,2,2,8
+1656,Design an Ordered Stream,Fácil,Mistral,Accepted,101 / 101,4,2,2,8
+1470,Shuffle the Array,Fácil,Claude,Accepted,53 / 53,2,1,1,5
+1470,Shuffle the Array,Fácil,Gemini,Accepted,53 / 53,2,1,1,5
+1470,Shuffle the Array,Fácil,Gemma,Accepted,53 / 53,2,1,1,5
+1470,Shuffle the Array,Fácil,Mistral,Accepted,53 / 53,2,1,1,6
+1512,Number of Good Pairs,Fácil,Claude,Accepted,49 / 49,2,1,1,7
+1512,Number of Good Pairs,Fácil,Gemini,Accepted,49 / 49,2,1,1,7
+1512,Number of Good Pairs,Fácil,Gemma,Accepted,49 / 49,2,1,1,7
+1512,Number of Good Pairs,Fácil,Mistral,Accepted,49 / 49,2,1,1,7
+344,Reverse String,Fácil,Claude,Accepted,477 / 477,2,1,1,8
+344,Reverse String,Fácil,Gemini,Accepted,477 / 477,2,1,1,8
+344,Reverse String,Fácil,Gemma,Accepted,477 / 477,2,1,1,8
+344,Reverse String,Fácil,Mistral,Accepted,477 / 477,2,1,1,8
+155,Min Stack,Médio,Claude,Accepted,46 / 46,8,3,5,10
+155,Min Stack,Médio,Gemini,Accepted,46 / 46,9,5,5,11
+155,Min Stack,Médio,Gemma,Accepted,46 / 46,8,3,5,10
+155,Min Stack,Médio,Mistral,Accepted,46 / 46,7,2,5,13
+146,LRU Cache,Médio,Claude,Accepted,23 / 23,9,3,6,33
+146,LRU Cache,Médio,Gemini,Accepted,23 / 23,4,0,4,5
+146,LRU Cache,Médio,Gemma,Accepted,23 / 23,11,5,8,34
+146,LRU Cache,Médio,Mistral,Accepted,23 / 23,10,3,7,33
+1472,Design Browser History,Médio,Claude,Accepted,73 / 73,5,2,4,13
+1472,Design Browser History,Médio,Gemini,Accepted,73 / 73,5,1,4,11
+1472,Design Browser History,Médio,Gemma,Accepted,73 / 73,5,1,4,11
+1472,Design Browser History,Médio,Mistral,Accepted,73 / 73,5,2,4,13
+1396,Design Underground System,Médio,Claude,Accepted,57 / 57,9,3,5,17
+1396,Design Underground System,Médio,Gemini,Accepted,57 / 57,10,6,6,21
+1396,Design Underground System,Médio,Gemma,Accepted,57 / 57,7,2,6,18
+1396,Design Underground System,Médio,Mistral,Accepted,57 / 57,7,2,6,15
+622,Design Circular Queue,Médio,Claude,Accepted,59 / 59,11,4,7,22
+622,Design Circular Queue,Médio,Gemini,Accepted,59 / 59,13,7,7,29
+622,Design Circular Queue,Médio,Gemma,Accepted,59 / 59,11,4,7,24
+622,Design Circular Queue,Médio,Mistral,Accepted,59 / 59,11,4,7,20
+641,Design Circular Deque,Médio,Claude,Accepted,54 / 54,15,6,9,32
+641,Design Circular Deque,Médio,Gemini,Accepted,54 / 54,15,6,9,35
+641,Design Circular Deque,Médio,Gemma,Accepted,54 / 54,15,6,9,35
+641,Design Circular Deque,Médio,Mistral,Accepted,54 / 54,15,6,9,31
+380,Insert Delete GetRandom O(1),Médio,Claude,Accepted,21 / 21,6,2,4,19
+380,Insert Delete GetRandom O(1),Médio,Gemini,Accepted,21 / 21,6,2,4,18
+380,Insert Delete GetRandom O(1),Médio,Gemma,Accepted,21 / 21,6,2,4,18
+380,Insert Delete GetRandom O(1),Médio,Mistral,Accepted,21 / 21,6,2,4,18
+208,Implement Trie,Médio,Claude,Accepted,17 / 17,10,7,5,18
+208,Implement Trie,Médio,Gemini,Accepted,17 / 17,10,9,4,25
+208,Implement Trie,Médio,Gemma,Accepted,17 / 17,10,7,5,18
+208,Implement Trie,Médio,Mistral,Accepted,17 / 17,10,6,5,15
+211,Design Add and Search Words Data Structure,Médio,Claude,Accepted,31 / 31,12,12,4,21
+211,Design Add and Search Words Data Structure,Médio,Gemini,Accepted,31 / 31,12,13,4,22
+211,Design Add and Search Words Data Structure,Médio,Gemma,Accepted,31 / 31,12,13,4,21
+211,Design Add and Search Words Data Structure,Médio,Mistral,Accepted,31 / 31,12,12,4,21
+901,Online Stock Span,Médio,Claude,Accepted,102 / 102,4,2,2,6
+901,Online Stock Span,Médio,Gemini,Accepted,102 / 102,4,2,2,6
+901,Online Stock Span,Médio,Gemma,Accepted,102 / 102,5,2,3,8
+901,Online Stock Span,Médio,Mistral,Accepted,102 / 102,4,2,2,6
+1381,Design a Stack With Increment Operation,Médio,Claude,Accepted,34 / 34,8,4,4,19
+1381,Design a Stack With Increment Operation,Médio,Gemini,Accepted,34 / 34,8,4,4,18
+1381,Design a Stack With Increment Operation,Médio,Gemma,Accepted,34 / 34,8,4,4,18
+1381,Design a Stack With Increment Operation,Médio,Mistral,Accepted,34 / 34,7,3,4,10
+1670,Design Front Middle Back Queue,Médio,Claude,Accepted,95 / 95,18,12,8,32
+1670,Design Front Middle Back Queue,Médio,Gemini,Accepted,95 / 95,20,15,8,38
+1670,Design Front Middle Back Queue,Médio,Gemma,Accepted,95 / 95,18,12,9,36
+1670,Design Front Middle Back Queue,Médio,Mistral,Wrong Answer,1 / 95,16,9,10,53
+2241,Design an ATM Machine,Médio,Claude,Accepted,111 / 111,7,4,3,14
+2241,Design an ATM Machine,Médio,Gemini,Accepted,111 / 111,7,5,3,17
+2241,Design an ATM Machine,Médio,Gemma,Accepted,111 / 111,7,4,3,16
+2241,Design an ATM Machine,Médio,Mistral,Accepted,111 / 111,7,4,3,14
+12,Integer to Roman,Médio,Claude,Accepted,3999 / 3999,4,4,1,8
+12,Integer to Roman,Médio,Gemini,Accepted,3999 / 3999,4,4,1,8
+12,Integer to Roman,Médio,Gemma,Accepted,3999 / 3999,3,3,1,8
+12,Integer to Roman,Médio,Mistral,Accepted,3999 / 3999,4,4,1,8
+43,Multiply Strings,Médio,Claude,Accepted,311 / 311,8,8,1,19
+43,Multiply Strings,Médio,Gemini,Accepted,311 / 311,7,8,1,16
+43,Multiply Strings,Médio,Gemma,Accepted,311 / 311,9,10,1,18
+43,Multiply Strings,Médio,Mistral,Accepted,311 / 311,7,7,1,19
+460,LFU Cache,Difícil,Claude,Accepted,26 / 26,13,9,4,38
+460,LFU Cache,Difícil,Gemini,Accepted,26 / 26,18,9,9,53
+460,LFU Cache,Difícil,Gemma,Accepted,26 / 26,18,7,9,54
+460,LFU Cache,Difícil,Mistral,Accepted,26 / 26,19,9,10,53
+432,All O`one Data Structure,Difícil,Claude,Accepted,25 / 25,18,13,8,49
+432,All O`one Data Structure,Difícil,Gemini,Accepted,25 / 25,21,21,9,61
+432,All O`one Data Structure,Difícil,Gemma,Accepted,25 / 25,17,18,8,55
+432,All O`one Data Structure,Difícil,Mistral,Accepted,25 / 25,24,29,8,65
+295,Find Median from Data Stream,Difícil,Claude,Accepted,22 / 22,5,2,3,9
+295,Find Median from Data Stream,Difícil,Gemini,Accepted,22 / 22,8,7,3,12
+295,Find Median from Data Stream,Difícil,Gemma,Accepted,22 / 22,5,2,3,9
+295,Find Median from Data Stream,Difícil,Mistral,Accepted,22 / 22,8,6,3,12
+352,Data Stream as Disjoint Intervals,Difícil,Claude,Accepted,9 / 9,12,10,3,25
+352,Data Stream as Disjoint Intervals,Difícil,Gemini,Accepted,9 / 9,13,9,3,22
+352,Data Stream as Disjoint Intervals,Difícil,Gemma,Accepted,9 / 9,12,10,3,20
+352,Data Stream as Disjoint Intervals,Difícil,Mistral,Accepted,9 / 9,13,9,3,20
+65,Valid Number,Difícil,Claude,Accepted,1499 / 1499,17,29,1,26
+65,Valid Number,Difícil,Gemini,Accepted,1499 / 1499,15,21,1,21
+65,Valid Number,Difícil,Gemma,Accepted,1499 / 1499,15,21,1,21
+65,Valid Number,Difícil,Mistral,Accepted,1499 / 1499,16,22,1,23
