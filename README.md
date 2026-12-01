@@ -36,27 +36,6 @@ Este estudo investiga e compara o desempenho de quatro Grandes Modelos de Lingua
 
 > As versões que foram utilizadas para cada ferramenta estão documentadas no arquivo [`VERSOES.md`](./VERSOES.md).
 
-## 3. Estrutura do repositório
-
-```text
-dev-DOO/
-│
-├── analise-sonar-qube/                 # Dados da análise estática.
-│   └── metricas.csv                    # Métricas consolidadas em formato tabular.
-│
-├── codigos-gerados/                    # Saídas geradas pelas IAs.
-│   ├── Claude/                         # 30 arquivos .java gerados pelo Claude.
-│   ├── Gemini/                         # 30 arquivos .java gerados pelo Gemini.
-│   ├── Gemma/                          # 30 arquivos .java gerados pelo Gemma.
-|   └── Mistral/                        # 30 arquivos .java gerados pelo Mistral.
-│
-├── img/                                # Imagens ilustrativas da reprodução do estudo.
-│
-├── prompts/                            # Prompts que foram enviados às LLMs.
-│
-├── LICENSE                             # Licença como preservação dos direitos autorais.
-├── README.md                           # Documentação principal do projeto.
-└── sonar-project.properties            # Modelo de configuração do SonarScanner.
 ```
 ### Detalhamento da estrututa do repositório
 
