@@ -127,7 +127,7 @@ sonar-scanner --version
 
 ### Etapa 1: Validação de lógica na plataforma LeetCode
 
-A verificação do *Status LeetCode* e *Testes Passados* de cada solução é feita diretamente na plataforma LeetCode seguindo os seguinte passos e como ilustra na [Figura 1](#fig-leetcode):
+A verificação do *Status LeetCode* e *Testes Passados* de cada solução é feita diretamente na plataforma LeetCode seguindo os seguinte passos:
 
 1. Acesse o problema correspondente na plataforma [LeetCode](https://leetcode.com/).
 2. (1º) Selecione a linguagem para *Java*
@@ -135,13 +135,6 @@ A verificação do *Status LeetCode* e *Testes Passados* de cada solução é fe
 3. (3º) Cole o código no editor da questão correspondente.
 4. (4º) Execute o *submit* ou *Ctrl + Enter*.
 5. Registre o *Status LeetCode* e *Testes Passados*.
-
-<a name='fig-leetcode'></a>
-<p align=center>
-    <img src='img/resultadosPlataformaLeetCode.png' alt='Passo a passo para a coleta dos resultados na plataforma LeetCode.' width='250px'>
-    <br>
-    <strong>Figura 1:</strong> Passo a passo para a coleta dos resultados na plataforma LeetCode.
-</p>
 
 > [!CAUTION]
 > **Observação Importante:** Nenhuma alteração deve ser feita no código gerado pelas LLM's. A submissão deve utilizar a saída bruta exatamente como consta no repositório.
