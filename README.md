@@ -36,7 +36,6 @@ Este estudo investiga e compara o desempenho de quatro Grandes Modelos de Lingua
 
 > As versões que foram utilizadas para cada ferramenta estão documentadas no arquivo [`VERSOES.md`](./VERSOES.md).
 
-```
 ### Detalhamento da estrututa do repositório
 
 - **`codigos-gerados/`** — contém a saída bruta de cada LLM para os 30 problemas avaliados, organizada por modelo (`Claude/`, `Gemini/`, `Gemma/`, `Mistral/`).
